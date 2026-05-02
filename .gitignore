@@ -1,0 +1,40 @@
+# ----- Go build artifacts -----
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# ----- Coverage / profiling -----
+*.out
+*.coverprofile
+coverage.out
+cover.out
+cpu.out
+mem.out
+
+# ----- Common build/temp folders -----
+bin/
+build/
+dist/
+tmp/
+
+# ----- Environment / logs -----
+.env
+.env.*
+!.env.example
+*.log
+
+# ----- OS / editor artifacts -----
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+
+# ----- Known local binaries in this repo -----
+02-hello-world/hello_world
+03-basic/main
+snippetbox/main
