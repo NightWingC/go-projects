@@ -2,7 +2,7 @@
 <html lang='en'>
     <head>
         <meta charset='utf-8'>
-        <title>Home - Snippetbox</title>
+        {{ define "title" }}Home - Snippetbox{{ end }}
     </head>
     <body>
         <header>
@@ -10,10 +10,10 @@
                 <a href="/">Snippetbox</a>
             </h1>
         </header>
-        <main>
+        {{ define "main" }}
             <h2>Latest Snippets</h2>
             <p>There's nothing to see here yet!</p>  
-        </main>
+        {{ end }}
         <footer>
             Powered by <a href="https://golang.org/">Go</a>
         </footer>

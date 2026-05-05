@@ -2,18 +2,36 @@ package main
 
 import "fmt"
 
+const Tax = 0.16
+
 func main() {
-	a := true
-	b := false
+	var clientName string
+	var clientEmail string
+	var subtotal float64
 
-	//  and (&&) (Todos debes ser verdaderos)
-	fmt.Println(a && b)
+	fmt.Println("Ticket por consola")
+	fmt.Println("Nombre del cliente: ")
+	fmt.Scan(&clientName)
 
-	// or ( || ) (uno debe ser verdadero)
-	fmt.Println(a || b)
+	fmt.Println("Email del cliente: ")
+	fmt.Scan(&clientEmail)
+
+	fmt.Println("Subtotal productos: ")
+	fmt.Scan(&subtotal)
+
+	fmt.Println("------------------------------")
+	fmt.Printf("Subtotal: %.2f\n", subtotal)
+	fmt.Printf("Impuestos: %.2f\n", subtotal * Tax)
+	fmt.Printf("Total: %.2f\n", subtotal * (1 + Tax))
+	fmt.Println("------------------------------")
+
+	// Ticket con impuestos
+	// Nombre del cliente
+	// Email cliente
+	// Subtotal
 	
-	// not (!) (Negar todo)
-	fmt.Println(!a)
-	fmt.Println(!b)
-
+	// Respuesta
+	// subtotal
+	// impuestos
+	// total
 }
